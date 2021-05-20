@@ -19,7 +19,7 @@ Occurences:
 
 ## Github wokrflows
 
-### Pull Request CI - Build of Quarkus `main`
+### Pull Request CI - build of Quarkus `main`
 
 `build-master` job - no need for that, remove entirely. Alternatively, adjust to build appropriate branch of Quarkus. E.g.:
 ```yaml
