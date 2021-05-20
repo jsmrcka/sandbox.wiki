@@ -71,6 +71,14 @@ jobs:
 #    needs: quarkus-main-build
     ...
 ```
+Occurences:
+- [.github/workflows/pr.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/pr.yaml)
+
 
 ### Daily Build and Quarkus ecosystem CI
+
 Triggered only on default branch.
+
+Occurences:
+- [.github/workflows/daily.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/daily.yaml)
+- [.github/workflows/quarkus-snapshot.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/quarkus-snapshot.yaml)
