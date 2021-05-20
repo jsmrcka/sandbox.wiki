@@ -1,5 +1,5 @@
 # New branch - needed adjustments and things to look out for
-
+## POM
 ## Github wokrflows (`/.github/workflows/ci.yml`)
 ### Build of `main` branch or any build using Quarkus `main`
 `build-master` job - either remove entirely, or adjust to build appropriate branch of Quarkus. E.g.:
@@ -35,5 +35,45 @@
         with:
           name: ci-artifacts
           path: artifacts-jvm${{ matrix.java }}.zip
+...
+```
+## Kubernetes resources
+When referencing a repository, look out for compatibility issues with (un)specified branch. E.g:
+```
+...
+- apiVersion: build.openshift.io/v1
+  kind: BuildConfig
+  metadata:
+    name: quickstart-using-s2i
+  spec:
+    output:
+      to:
+        kind: ImageStreamTag
+        name: quickstart-using-s2i:latest
+    source:
+      git:
+        uri: https://github.com/quarkusio/quarkus-quickstarts
+        ref: "1.11"
+      contextDir: "getting-started"
+      type: Git
+      configMaps:
+      - configMap:
+          name: settings-mvn
+        destinationDir: "/configuration"
+    strategy:
+      type: Source
+      sourceStrategy:
+        env:
+        - name: MAVEN_ARGS
+          value: -s /configuration/settings.xml -Dquarkus-plugin.version=${version.plugin.quarkus} -Dquarkus.platform.version=${version.quarkus} -Dquarkus.platform.group-id=${quarkus.platform.group-id} -Dquarkus.platform.artifact-id=${quarkus.platform.artifact-id} -DskipTests=true
+        from:
+          # This is the default JDK version when creating the quickstart from OpenShift Console
+          kind: ImageStreamTag
+          namespace: openshift
+          name: 'java:openjdk-11-el7'
+    triggers:
+    - type: ConfigChange
+    - type: ImageChange
+      imageChange: {}
 ...
 ```
