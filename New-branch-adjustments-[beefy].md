@@ -39,7 +39,7 @@ In parent POM, adjust Quarkus version, dependencies, build image versions, or ot
     </profiles>
 </project>
 ```
-Occurences:
+References:
 - [pom.xml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/pom.xml)
 - [005-quarkus-and-maven-profiles/pom.xml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/005-quarkus-and-maven-profiles/pom.xml)
 
@@ -71,7 +71,7 @@ jobs:
 #    needs: quarkus-main-build
     ...
 ```
-Occurences:
+References:
 - [.github/workflows/pr.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/pr.yaml)
 
 
@@ -79,6 +79,6 @@ Occurences:
 
 Triggered only on default branch.
 
-Occurences:
+References:
 - [.github/workflows/daily.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/daily.yaml)
 - [.github/workflows/quarkus-snapshot.yaml](https://github.com/quarkus-qe/beefy-scenarios/blob/main/.github/workflows/quarkus-snapshot.yaml)
