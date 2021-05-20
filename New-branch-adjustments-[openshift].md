@@ -1,9 +1,10 @@
 # New branch - needed adjustments and things to look out for
 ## POM
+
 ## Github wokrflows (`/.github/workflows/ci.yml`)
 ### Build of `main` branch or any build using Quarkus `main`
 `build-master` job - either remove entirely, or adjust to build appropriate branch of Quarkus. E.g.:
-```
+```yaml
 ...
   build-master:
     name: JVM build - Quarkus 1.11
@@ -39,7 +40,7 @@
 ```
 ## Kubernetes resources
 When referencing a repository, look out for compatibility issues with (un)specified branch. E.g:
-```
+```yaml
 ...
 - apiVersion: build.openshift.io/v1
   kind: BuildConfig
