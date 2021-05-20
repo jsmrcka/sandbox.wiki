@@ -3,6 +3,7 @@
 In parent POM, adjust Quarkus version, dependencies, or other configuration if needed. E.g.:
 ```xml
 ...
+    <groupId>io.quarkus.ts.openshift</groupId>
     <artifactId>parent</artifactId>
 ...
     <properties>
