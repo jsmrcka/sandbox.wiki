@@ -16,7 +16,7 @@ Occurences:
 - [pom.xml](https://github.com/quarkus-qe/quarkus-openshift-test-suite/blob/main/pom.xml)
 
 
-## Github wokrflows (`/.github/workflows/ci.yml`)
+## Github wokrflows
 
 ### Build of `main` branch or any build using Quarkus `main`
 
