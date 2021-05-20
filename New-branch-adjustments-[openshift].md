@@ -13,7 +13,7 @@ In parent POM, adjust Quarkus version, dependencies, build image versions, or ot
     </properties>
 ...
 ```
-Occurences:
+References:
 - [pom.xml](https://github.com/quarkus-qe/quarkus-openshift-test-suite/blob/main/pom.xml)
 
 
@@ -36,7 +36,7 @@ Occurences:
       ...
 ...
 ```
-Occurences:
+References:
 * [.github/workflows/ci.yml](https://github.com/quarkus-qe/quarkus-openshift-test-suite/blob/main/.github/workflows/ci.yml)
 
 
@@ -58,5 +58,5 @@ When referencing a repository, look out for compatibility issues with (un)specif
     ...
 ...
 ```
-Occurences:
+References:
 - [external-applications/quickstart-using-s2i/src/test/resources/quickstart-using-s2i.yaml](https://github.com/quarkus-qe/quarkus-openshift-test-suite/blob/main/external-applications/quickstart-using-s2i/src/test/resources/quickstart-using-s2i.yaml)
