@@ -1,6 +1,6 @@
 # New branch - needed adjustments and things to look out for
 ## POM
-In parent POM, adjust Quarkus version, dependencies, or other configuration if needed. E.g.:
+In parent POM, adjust Quarkus version, dependencies, build image versions (mandrel), or other configuration if needed. E.g.:
 ```xml
 ...
     <groupId>io.quarkus.ts.openshift</groupId>
